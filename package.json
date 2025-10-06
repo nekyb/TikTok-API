@@ -1,0 +1,29 @@
+{
+  "name": "tiktok-scraper-api",
+  "version": "1.0.0",
+  "description": "API de TikTok Scraper con subida a qu.ax",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "tiktok",
+    "scraper",
+    "api",
+    "vercel"
+  ],
+  "author": "Tu Nombre",
+  "license": "MIT",
+  "dependencies": {
+    "tiktok-scraper": "^1.4.36",
+    "axios": "^1.6.0",
+    "form-data": "^4.0.0"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}
